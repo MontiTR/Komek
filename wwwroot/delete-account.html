@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Удаление аккаунта — Komek</title>
+<link rel="stylesheet" href="/css/app.css">
+<script type="module" src="/js/delete-account.js"></script>
+</head>
+<body style="padding:0">
+<main class="doc">
+  <p><a href="/">← Komek</a></p>
+  <h1>Удаление аккаунта Komek</h1>
+  <p>Здесь можно удалить аккаунт без установки приложения. Будут удалены профиль, сессии, друзья, все сообщения, бейджи и очки; телефоны, адреса и тексты ваших заявок будут стёрты. Обезличенные платёжные записи хранятся в течение срока, требуемого законом.</p>
+  <p class="muted">Перед удалением завершите или отмените активные заявки и выведите заработок с баланса. Если войти не получается — напишите на [support@домен] с адреса, который вы указывали в поддержку, и мы удалим аккаунт в течение 7 дней.</p>
+  <form id="f" class="card">
+    <label class="f">Имя пользователя</label><input name="name" required autocomplete="username">
+    <label class="f">Пароль</label><input name="password" type="password" required autocomplete="current-password">
+    <label class="check"><input type="checkbox" name="sure" required> <span>Я понимаю, что удаление необратимо</span></label>
+    <button class="btn danger block">Удалить аккаунт</button>
+  </form>
+  <p id="result"></p>
+</main>
+</body>
+</html>

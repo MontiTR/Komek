@@ -1,0 +1,10 @@
+bin/
+obj/
+App_Data/
+*.db
+*.db-*
+users.json
+requests.json
+.env
+.git/
+.vs/
